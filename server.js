@@ -4,6 +4,11 @@ const app = express();
 
 app.use(express.json());
 
+// Swagger
+const { swaggerUi, swaggerSpec } = require("./swagger");
+
+app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
+
 // Rotas
 const pacienteRoutes = require("./routes/pacienteRoutes");
 const especialidadeRoutes = require("./routes/especialidadeRoutes");
