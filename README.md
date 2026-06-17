@@ -18,3 +18,4 @@ Projeto backend desenvolvido com Node.js, Prisma ORM e MySQL/MariaDB.
 - Express
 - Prisma ORM
 - MySQL / MariaDB
+"# CLINICAAAAA"  
